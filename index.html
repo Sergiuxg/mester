@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meșterul Casei</title>
+    <link rel="icon" type="image/png" href="IMG_2101.PNG?v=123">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <nav>
+        <div class="logo"><img src="IMG_2101.PNG" alt="" width="30" height="30"> Meșterul Casei</div>
+        <ul class="nav-links">
+            <li><a href="#servicii">Servicii</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="recenzii.html">Recenzii</a></li>
+        </ul>
+        <button class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
+
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Lucrări Mici și Ajustări în Locuință</h1>
+    <p>Rezolv problemele mici din casă: de la reparații și ajustări, până la instalări simple. Lucrez rapid, eficient și cu grijă, ca tu să te bucuri de confort fără bătăi de cap.</p>
+    <button class="cta-button" onclick="openModal()">Solicită o Ofertă</button>
+</section>
+
+<section id="servicii" class="container">
+    <h2 class="section-title">Serviciile Mele</h2>
+    <div class="services-grid">
+        <div class="service-card">
+            <div class="service-icon">🔨</div>
+            <h3>Instalări și Montaj</h3>
+            <ul>
+                <li>Montare tablouri și oglinzi</li>
+                <li>Instalare perdele și draperii</li>
+                <li>Montaj mobilier</li>
+                <li>Instalare electrocasnice</li>
+                <li>Montare candelabre</li>
+                <li>Instalare prize și întrerupătoare</li>
+            </ul>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🏠</div>
+            <h3>Finisaje și Pardoseli</h3>
+            <ul>
+                <li>Înlocuire linoleum</li>
+                <li>Montare laminat</li>
+                <li>Instalare plinte</li>
+                <li>Montare faianță și gresie</li>
+                <li>Lipire tapet</li>
+                <li>Tencuieli interioare</li>
+            </ul>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🎨</div>
+            <h3>Zugrăveli și Vopsitorie</h3>
+            <ul>
+                <li>Vopsire pereți</li>
+                <li>Vopsire tavane</li>
+                <li>Finisaje decorative</li>
+                <li>Pregătire suprafețe</li>
+                <li>Reparații gips-carton</li>
+                <li>Șpacluire</li>
+            </ul>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🚰</div>
+            <h3>Lucrări Sanitare</h3>
+            <ul>
+                <li>Montaj chiuvete</li>
+                <li>Instalare robinete</li>
+                <li>Montaj căzi și cabine de duș</li>
+                <li>Instalare toalete</li>
+                <li>Montaj boilere</li>
+                <li>Instalare filtre de apă</li>
+                <li>Desfundare țevi</li>
+            </ul>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">⚡</div>
+            <h3>Lucrări Electrice</h3>
+            <ul>
+                <li>Instalări electrice</li>
+                <li>Reparații electrice</li>
+                <li>Montaj corpuri de iluminat</li>
+                <li>Conectare aparate electrice</li>
+                <li>Montaj prize și întrerupătoare</li>
+                <li>Verificări instalații</li>
+            </ul>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🔧</div>
+            <h3>Alte Servicii</h3>
+            <ul>
+                <li>Montaj radiatoare</li>
+                <li>Asamblare mobilier</li>
+                <li>Reamplasare mobilier</li>
+                <li>Reparații casnice mici</li>
+                <li>Conectare aparate</li>
+                <li>Mentenanță generală</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section id="avantaje" class="advantages">
+    <div class="container">
+        <h2 class="section-title">De Ce Să Mă Alegi?</h2>
+        <div class="advantages-grid">
+            <div class="advantage-card">
+                <div class="advantage-icon">⚡</div>
+                <h3>Execuție Rapidă</h3>
+                <p>Lucrez eficient și respect termenele stabilite</p>
+            </div>
+            <div class="advantage-card">
+                <div class="advantage-icon">✨</div>
+                <h3>Lucru Curat</h3>
+                <p>Las casa ta curată după fiecare lucrare</p>
+            </div>
+            <div class="advantage-card">
+                <div class="advantage-icon">📅</div>
+                <h3>Program Flexibil</h3>
+                <p>Mă adaptez nevoilor și programului tău</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="zone" class="coverage">
+    <div class="container">
+        <div class="coverage-info">
+            <h3>Zonele de efectuare a lucrărilor</h3>
+            <p>Ofer servicii în următoarele localități:</p>
+            <div class="locations">
+                <div class="location-badge">📍 Chișinău</div>
+                <div class="location-badge">📍 Ialoveni</div>
+                <div class="location-badge">📍 Strășeni</div>
+                <div class="location-badge">📍 Hîncești</div>
+                <div class="location-badge">📍 Anenii Noi</div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contactează-mă pentru o Ofertă</h2>
+    <p>Sunt gata să te ajut cu orice lucrare în locuința ta!</p>
+    <div class="contact-info">
+        <div class="contact-item">
+            <span class="contact-icon">📱</span>
+            <span>Telefon: +373 68597614</span>
+        </div>
+        <div class="contact-item">
+            <span class="contact-icon">✉️</span>
+            <span>Email: gorceagsergiu7@gmail.com</span>
+        </div>
+    </div>
+    <div style="margin-top: 2rem;">
+        <a href="tel:+37368597614" class="cta-button">Sună Acum</a>
+    </div>
+</section>
+
+<!-- Modal Formular -->
+<div id="offerModal" class="modal">
+    <div class="modal-content">
+        <button class="close-modal" onclick="closeModal()">&times;</button>
+        <h2>Solicită o Ofertă</h2>
+        <div id="successMessage" class="success-message">
+            ✓ Mesajul a fost trimis cu succes! Vă vom contacta în curând.
+        </div>
+        <div id="errorMessage" class="error-message">
+            ✗ A apărut o eroare. Vă rugăm încercați din nou.
+        </div>
+        <form id="offerForm" onsubmit="submitForm(event)">
+            <div class="form-group">
+                <label for="name">Numele și Prenumele *</label>
+                <input type="text" id="name" name="name" required placeholder="Ex: Ion Popescu">
+            </div>
+            <div class="form-group">
+                <label for="phone">Număr de Telefon *</label>
+                <input type="tel" id="phone" name="phone" required placeholder="Ex: +373 69 123 456">
+            </div>
+            <div class="form-group">
+                <label for="message">Descrieți lucrarea de care aveți nevoie *</label>
+                <textarea id="message" name="message" required placeholder="Descrieți detaliat ce servicii vă trebuie..."></textarea>
+            </div>
+            <button type="submit" class="submit-button" id="submitBtn">Trimite Cererea</button>
+        </form>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2025 Meșterul Casei. Toate drepturile rezervate.</p>
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
